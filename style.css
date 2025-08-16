@@ -1,0 +1,99 @@
+.containerr {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f1f1f1;
+}
+
+.cardd {
+  width: 350px;
+  height: 450px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 20px;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.4s ease;
+}
+
+.cardd:hover {
+  box-shadow: 0 25px 60px rgba(145, 94, 255, 0.3);
+}
+
+.sud-card {
+  height: 180px;
+  width: 300px;
+  margin: 20px auto;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #b182ee, #9f74e3);
+  transition: transform 0.4s ease;
+  position: relative;
+}
+
+.new {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #00c070;
+  color: white;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.3s ease;
+}
+
+.cardd:hover .new {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.title-text {
+  text-align: center;
+  font-weight: 700;
+  color: #111;
+  transition: color 0.3s ease;
+}
+
+.sub-head {
+  text-align: center;
+  font-size: 23px;
+  color: #777;
+}
+
+.price-text {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111;
+  transition: color 0.3s ease;
+}
+
+.cardd:hover .title-text,
+.cardd:hover .price-text {
+  color: #9f74e3;
+}
+
+.addition {
+  background-color: #9f74e3;
+  border-radius: 50%;
+  height: 50px;
+  width: 50px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  transition: all 0.4s ease;
+}
+
+.cardd:hover .addition {
+  box-shadow: 0 0 0 4px #e5d8ff;
+  background-color: #8f5ee5;
+  transform: scale(1.1);
+}
